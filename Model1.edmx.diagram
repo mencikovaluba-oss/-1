@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="eed9c387d297421fbd655e76e1fcc1f9" Name="Diagram1">
+        <EntityTypeShape EntityType="практика1Model.sysdiagrams" Width="1.5" PointX="8.75" PointY="1.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="практика1Model.Заявки" Width="1.5" PointX="3" PointY="4" IsExpanded="true" />
+        <EntityTypeShape EntityType="практика1Model.Отдел" Width="1.5" PointX="3.75" PointY="1.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="практика1Model.Подразделение" Width="1.5" PointX="0.75" PointY="5.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="практика1Model.Пользователи" Width="1.5" PointX="8.25" PointY="4.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="практика1Model.Посетители" Width="1.5" PointX="6" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="практика1Model.Сотрудник" Width="1.5" PointX="6" PointY="4.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="практика1Model.Статус" Width="1.5" PointX="0.75" PointY="2" IsExpanded="true" />
+        <EntityTypeShape EntityType="практика1Model.Тип_заявки" Width="1.5" PointX="0.75" PointY="8.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="практика1Model.ЧерныйСписок" Width="1.5" PointX="8.25" PointY="9.375" IsExpanded="true" />
+        <AssociationConnector Association="практика1Model.FK__Заявки__id_подра__239E4DCF" ManuallyRouted="false" />
+        <AssociationConnector Association="практика1Model.FK__Заявки__id_стату__24927208" ManuallyRouted="false" />
+        <AssociationConnector Association="практика1Model.FK__Заявки__сотрудни__22AA2996" ManuallyRouted="false" />
+        <AssociationConnector Association="практика1Model.FK__Заявки__тип_заяв__21B6055D" ManuallyRouted="false" />
+        <AssociationConnector Association="практика1Model.FK__Пользоват__id_за__286302EC" ManuallyRouted="false" />
+        <AssociationConnector Association="практика1Model.FK_Пользователи_Заявки" ManuallyRouted="false" />
+        <AssociationConnector Association="практика1Model.FK__Сотрудник__id_от__1A14E395" ManuallyRouted="false" />
+        <AssociationConnector Association="практика1Model.FK__Сотрудник__id_по__1920BF5C" ManuallyRouted="false" />
+        <AssociationConnector Association="практика1Model.FK__Пользоват__id_по__29572725" ManuallyRouted="false" />
+        <AssociationConnector Association="практика1Model.FK__ЧерныйСпи__id_по__4BAC3F29" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
